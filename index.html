@@ -63,6 +63,57 @@
   <section id="sekcja-4">
     <div class="kontener">
       <h2>Sekcja 4</h2>
+      # Sekcja 4 – Formularz i stopka
+
+Gałąź: `feature/sekcja-4` · commit np. `Sekcja 4: dodaj formularz i stopkę`
+
+## 1. HTML
+
+W `index.html` zamień całą `<section id="sekcja-4">…</section>` na:
+
+```html
+  <section id="sekcja-4">
+    <div class="kontener">
+      <div class="zgloszenie">
+        <div class="opis">
+          <h2>Zgłoś zaginięcie</h2>
+          <p>Wypełnij formularz. Twoje zgłoszenie zostanie starannie wydrukowane, złożone w samolocik i wypuszczone przez okno.</p>
+        </div>
+
+        <form class="formularz">
+          <div class="pole">
+            <label for="imie">Imię skarpetki</label>
+            <input id="imie" type="text" placeholder="np. Zbyszek">
+          </div>
+
+          <div class="pole">
+            <label for="ostatnio">Gdzie widziana ostatnio?</label>
+            <select id="ostatnio">
+              <option>W pralce</option>
+              <option>W pralce (ale inaczej)</option>
+              <option>Pod łóżkiem, w krainie kurzu</option>
+              <option>Na nodze współlokatora</option>
+            </select>
+          </div>
+
+          <div class="pole">
+            <label for="tesknota">Jak bardzo tęsknisz?</label>
+            <input id="tesknota" type="range" min="0" max="100" value="100">
+          </div>
+
+          <label class="zgoda">
+            <input type="checkbox" checked>
+            Akceptuję, że jej nie znajdziemy
+          </label>
+
+          <button type="button" class="przycisk">Wyślij do pralki</button>
+        </form>
+      </div>
+
+      <footer class="stopka">
+        <span>© 2026 Biuro Zaginionych Skarpetek. Żadna skarpetka nie ucierpiała przy tworzeniu tej strony (bo żadnej nie znaleźliśmy).</span>
+        <strong>Projekt grupowy · 4 osoby · 1 pralka</strong>
+      </footer>
     </div>
   </section>
 
