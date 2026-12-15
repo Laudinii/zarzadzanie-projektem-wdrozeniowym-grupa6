@@ -1,37 +1,30 @@
-# Biuro Zaginionych Skarpetek
+# Biuro Zaginionych Skarpetek (BZS) – Sekcja 3
 
-## Opis projektu
+Repozytorium stanowi mój indywidualny fork projektu zespołowego realizowanego w ramach przedmiotu **Zarządzanie projektem wdrożeniowym**.
 
-Biuro Zaginionych Skarpetek to humorystyczna, jednostronicowa strona internetowa „instytucji”, która od lat bezskutecznie prowadzi śledztwo w sprawie skarpetek znikających w pralce.
+## O projekcie
+Aplikacja internetowa prezentująca działanie fikcyjnego „Biura Zaginionych Skarpetek”. Projekt realizowany jest w modelu **Fork + Pull Request** z podziałem na niezależne sekcje strony.
 
-Projekt powstał w ramach zajęć na studiach. Jego głównym celem nie jest sama strona, tylko przećwiczenie pracy zespołowej: korzystania z systemu kontroli wersji Git, tworzenia i przeglądania pull requestów na GitHubie oraz planowania zadań w Trello. Strona jest podzielona na 4 sekcje, a każdą z nich wykonuje inna osoba z zespołu na osobnym branchu.
-
-## Funkcjonalności
-
-- **Sekcja 1 – Nagłówek:** logo biura, menu nawigacyjne z linkami do pozostałych sekcji, hasło przewodnie i przyciski prowadzące do galerii i formularza.
-- **Sekcja 2 – Listy gończe:** karty poszukiwanych skarpetek z imieniem, opisem i „nagrodą” za odnalezienie.
-- **Sekcja 3 – Statystyki biura:** kafelki z (niezbyt imponującymi) wynikami biura, np. liczbą odnalezionych skarpetek.
-- **Sekcja 4 – Formularz i stopka:** formularz zgłoszenia zaginięcia skarpetki oraz stopka strony.
-- Responsywny układ, który dopasowuje się do szerokości ekranu.
-- Wspólna kolorystyka strony zdefiniowana w zmiennych CSS.
+## Mój zakres prac (Sekcja 3)
+W ramach projektu odpowiadałem za zaprojektowanie i wdrożenie **Sekcji 3** (`#sekcja-3`):
+- Przygotowanie semantycznej struktury HTML w pliku `index.html`.
+- Ostylowanie sekcji w pliku `style.css` z zachowaniem izolacji selektorów (`#sekcja-3 ...`).
+- Dokumentacja postępów na tablicy Trello oraz zgłoszenie zmian przez Pull Request.
 
 ## Wykorzystane technologie
+- HTML5
+- CSS3
+- Git & GitHub (Fork, Branching, Pull Requests, Code Review)
+- Trello (zarządzanie zadaniami)
 
-- **HTML5:** struktura strony.
-- **CSS3:** wygląd strony, w tym zmienne CSS i Flexbox.
-- **Git:** kontrola wersji.
-- **GitHub:** repozytorium, pull requesty i code review.
-- **Trello:** planowanie i śledzenie zadań zespołu.
-
-## Instrukcja uruchomienia
-
+## Instrukcja uruchomienia lokalnego
 1. Sklonuj repozytorium:
    ```bash
-   git clone <adres-repozytorium>
+   git clone https://github.com/Mat2137n/zarzadzanie-projektem-wdrozeniowym-grupa6.git
    ```
 2. Przejdź do folderu projektu:
    ```bash
-   cd bzs-strona
+   cd zarzadzanie-projektem-wdrozeniowym-grupa6
    ```
 3. Otwórz plik `index.html` w dowolnej przeglądarce internetowej, np. klikając go dwukrotnie.
 
@@ -44,5 +37,5 @@ Nie jest również wymagany żaden live server.
 | ------- | ----------------------------- |
 | [Kamil] | Sekcja 1 – Nagłówek           |
 | []      | Sekcja 2 – Listy gończe       |
-| []      | Sekcja 3 – Statystyki biura   |
+| [Marcin]| Sekcja 3 – Statystyki biura   |
 | []      | Sekcja 4 – Formularz i stopka |
