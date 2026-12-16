@@ -45,4 +45,4 @@ Nie jest również wymagany żaden live server.
 | [Kamil] | Sekcja 1 – Nagłówek           |
 |[Mateusz]| Sekcja 2 – Listy gończe       |
 | []      | Sekcja 3 – Statystyki biura   |
-| []      | Sekcja 4 – Formularz i stopka |ss
+| []      | Sekcja 4 – Formularz i stopka |
