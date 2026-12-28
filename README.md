@@ -36,6 +36,6 @@ Nie jest również wymagany żaden live server.
 | Osoba   | Zakres pracy                  |
 | ------- | ----------------------------- |
 | [Kamil] | Sekcja 1 – Nagłówek           |
-| []      | Sekcja 2 – Listy gończe       |
+|[Mateusz]| Sekcja 2 – Listy gończe       |
 | [Marcin]| Sekcja 3 – Statystyki biura   |
 | []      | Sekcja 4 – Formularz i stopka |

@@ -175,3 +175,59 @@ section {
   font-weight: 700;
   font-size: 18px;
 }
+#sekcja-3 {
+  background: var(--kolor-niebieski);
+  color: #FFFFFF;
+}
+
+#sekcja-3 .kontener {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+#sekcja-3 .naglowek {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#sekcja-3 h2 {
+  margin: 0;
+  font-size: 44px;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+#sekcja-3 .naglowek p {
+  margin: 0;
+  font-size: 20px;
+}
+
+#sekcja-3 .kafelki {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+#sekcja-3 .kafelek {
+  flex: 1 1 220px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 24px;
+  background: #FFFFFF;
+  color: var(--kolor-tekst);
+  border: 3px solid var(--kolor-tekst);
+  border-radius: 20px;
+}
+
+#sekcja-3 .liczba {
+  font-size: 56px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+#sekcja-3 .opis {
+  font-weight: 500;
+}
